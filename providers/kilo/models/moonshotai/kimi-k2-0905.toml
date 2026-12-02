@@ -1,13 +1,22 @@
-schema = 2
-base_model = "moonshotai/kimi-k2-0905"
 name = "MoonshotAI: Kimi K2 0905"
-description = "Kimi K2 0905 is the September update of [Kimi K2 0711](moonshotai/kimi-k2). It is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32..."
+description = "Kimi model for long-context chat, coding, and agentic reasoning"
+release_date = "2025-09-05"
+last_updated = "2025-09-05"
+attachment = false
+reasoning = false
+temperature = true
+tool_call = true
+open_weights = true
 
-[capabilities]
-structured_output = true
+[cost]
+input = 0.6
+output = 2.5
+cache_read = 0.15
 
-[cost.text.input]
-price = 0.6
+[limit]
+context = 131072
+output = 26215
 
-[cost.text.output]
-price = 2.5
+[modalities]
+input = ["text"]
+output = ["text"]
